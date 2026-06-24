@@ -30,5 +30,3 @@ O projeto possui operações de inserção, busca, remoção e tratamento de col
 Quando duas chaves diferentes geram o mesmo índice na tabela, ocorre uma colisão.
 
 Neste projeto, as colisões são tratadas utilizando **encadeamento separado**, onde cada posição da tabela possui uma lista ligada de elementos.
-
-Exemplo:
